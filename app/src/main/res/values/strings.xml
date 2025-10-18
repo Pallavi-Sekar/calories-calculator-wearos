@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wear Workout Timer</string>
+    <string name="enter_workouttype">Enter Workout Type (e.g. Run, Lift)</string>
+    <string name="start_timer">Start Timer</string>
+    <string name="stop_timer">Stop Timer</string>
+    <!-- Displayed when the timer is reset or initially loaded (e.g., 01:00) -->
+    <string name="initial_time">00:00:00</string>
+    <string name="view_history">View History</string>
+    <string name="save_workout">Save Workout</string>
+    <string name="workout_history">Workout History</string>
+    <string name="no_workouts">No workouts yet</string>
+    <string name="tap_to_start">Tap to start new workout</string>
+    <string name="long_press_delete">Long press to delete</string>
+</resources>
